@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Choose your JLPT level and open its exam information and study sections." />
+    <title>JLPT levels — Nihongo Kaidan</title>
+    <link rel="icon" href="logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Noto+Sans+JP:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Main navigation">
+        <a class="brand" href="index.html"><img class="brand-mark" src="logo.svg" alt="" width="38" height="38" /><span class="brand-text"><span>Nihongo Kaidan<span class="brand-period">.</span></span><small class="brand-ja" lang="ja">日本語階段</small></span></a>
+        <div class="sidebar-label">YOUR STUDY MAP</div>
+        <nav class="side-nav">
+          <a class="nav-link" href="index.html">Overview</a>
+          <a class="nav-link active" href="jlpt.html" aria-current="page">JLPT levels</a>
+          <a class="nav-link" href="business.html">Business Japanese</a>
+        </nav>
+      </aside>
+      <main>
+        <header class="topbar"><div class="breadcrumb"><a href="index.html">STUDY SPACE</a> <span>/</span> JLPT LEVELS</div><a href="business.html" class="top-link">Business Japanese</a></header>
+        <section class="roadmap-section jlpt-page" aria-labelledby="jlpt-title">
+          <div class="section-heading"><div><div class="eyebrow">THE JLPT ROADMAP</div><h1 id="jlpt-title" class="page-title">Choose your next level.</h1><p>Each level has its own exam guide, progress overview, and clickable study sections.</p></div></div>
+          <div class="study-section-cards">
+            <a class="study-section-card" href="n5.html"><h2>N5 · Starter</h2><p>Begin with Hiragana and Katakana, everyday kanji, vocabulary and essential grammar.</p><span>Open N5 study sections →</span></a>
+            <a class="study-section-card" href="n4.html"><h2>N4 · Basic</h2><p>Build everyday vocabulary and connect ideas with beginner grammar.</p><span>Open N4 study sections →</span></a>
+            <a class="study-section-card" href="n3.html"><h2>N3 · Bridge</h2><p>Explore intermediate kanji, grammar and conversation.</p><span>Open N3 study sections →</span></a>
+            <a class="study-section-card" href="n2.html"><h2>N2 · Advanced</h2><p>Study formal expressions, advanced vocabulary and precise reading.</p><span>Open N2 study sections →</span></a>
+            <a class="study-section-card" href="n1.html"><h2>N1 · Mastery</h2><p>Work with abstract vocabulary, nuanced grammar and formal language.</p><span>Open N1 study sections →</span></a>
+          </div>
+        </section>
+        <footer class="footer"><a class="footer-brand" href="index.html"><span lang="ja">階段</span> Nihongo Kaidan<span>.</span></a><p>A study map for the Japanese you want to use.</p></footer>
+      </main>
+    </div>
+    <script src="calm.js"></script>
+    <script src="config.js"></script>
+    <script src="auth.js"></script>
+  </body>
+</html>
